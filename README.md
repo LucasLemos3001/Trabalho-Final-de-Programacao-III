@@ -4,8 +4,9 @@
 ## Tema do Projeto
 Catálogo mágico e painel administrativo inspirados no universo de **Harry Potter** (Empório do Beco Diagonal), permitindo o gerenciamento de **Categorias** e **Produtos (Artefatos Mágicos)** com upload de imagens e exibição pública para visitantes.
 
-## Integrante
-- [Seu Nome Completo Aqui]
+## Integrantes
+- Lucas Lemos
+- Filipe Miranda 
 
 ## Descrição
 O sistema foi desenvolvido em PHP Orientado a Objetos (arquitetura MVC) integrado ao banco de dados MySQL via PDO, dividido em:
