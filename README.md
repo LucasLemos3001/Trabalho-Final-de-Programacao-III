@@ -1,7 +1,7 @@
-# ⚡ Escola de Magia de Hogwarts - Portal Interativo (Harry Potter)
+# ⚡ Escola de Magia de Hogwarts & Empório do Beco Diagonal
 
 ## Tema do Projeto
-Site interativo inspirado na **Escola de Magia e Bruxaria de Hogwarts** (Harry Potter), permitindo aos visitantes explorar as quatro casas (**Grifinória, Sonserina, Corvinal e Lufa-Lufa**), conhecer professores e disciplinas, acompanhar eventos (**Torneio Tribruxo** e **Quadribol**), inscrever-se como alunos, realizar o teste das casas/quiz e navegar pela loja de itens mágicos do **Beco Diagonal**.
+Portal interativo inspirado no universo de **Harry Potter**, permitindo explorar as quatro casas de Hogwarts (**Grifinória, Sonserina, Corvinal e Lufa-Lufa**), conhecer professores e disciplinas, acompanhar eventos (**Quadribol** e **Torneio Tribruxo**), realizar o quiz mágico, passar pela seleção do **Chapéu Seletor** (que adapta dinamicamente as cores do site à casa sorteada via sessão PHP) e navegar pelo catálogo de artefatos do **Beco Diagonal**.
 
 ## Integrantes
 - Lucas Lemos
@@ -9,7 +9,7 @@ Site interativo inspirado na **Escola de Magia e Bruxaria de Hogwarts** (Harry P
 
 ## Descrição
 O sistema foi desenvolvido em PHP Orientado a Objetos (arquitetura MVC) integrado ao banco de dados MySQL via PDO, dividido em:
-- **Site Público:** Página inicial interativa com as Casas de Hogwarts, professores e disciplinas, eventos, inscrição de alunos, teste do Chapéu Seletor/quiz, catálogo de itens mágicos com filtro por categoria e página de detalhes.
+- **Site Público:** Página inicial interativa com tema neutro de Hogwarts que muda automaticamente para as cores da casa escolhida pelo Chapéu Seletor (`$_SESSION`), quiz de feitiços, informações das casas, professores, eventos, catálogo completo com filtro por categoria e página de detalhes.
 - **Área Administrativa:** Protegida por sessão e autenticação segura (`password_hash` e `password_verify`), contando com CRUD completo de Produtos (Itens Mágicos), Categorias e Usuários.
 
 ## Instruções de Instalação
