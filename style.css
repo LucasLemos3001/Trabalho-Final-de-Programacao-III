@@ -1,0 +1,220 @@
+/* Tema Padrão Neutro: Hogwarts */
+body {
+    --cor-primaria: #1c222d;
+    --cor-escura: #252c3a;
+    --cor-rodape: #141820;
+    --cor-destaque: #c5a059;
+    --cor-titulo: #e5c17b;
+    --cor-fundo: #f4f1ea;
+    --cor-texto-botao: #e5c17b;
+    --cor-texto-header: #f4f1ea;
+
+    background-color: var(--cor-fundo);
+    color: #23272e;
+}
+
+/* Tema Grifinória */
+body.tema-grifinoria {
+    --cor-primaria: #740001;
+    --cor-escura: #4a0000;
+    --cor-rodape: #2b0909;
+    --cor-destaque: #d3a625;
+    --cor-titulo: #eeba30;
+    --cor-fundo: #f8f5ee;
+    --cor-texto-botao: #ffffff;
+    --cor-texto-header: #ffffff;
+}
+
+/* Tema Sonserina */
+body.tema-sonserina {
+    --cor-primaria: #1a472a;
+    --cor-escura: #0d2818;
+    --cor-rodape: #081a10;
+    --cor-destaque: #aaaaaa;
+    --cor-titulo: #d0d7de;
+    --cor-fundo: #f2f7f4;
+    --cor-texto-botao: #ffffff;
+    --cor-texto-header: #ffffff;
+}
+
+/* Tema Corvinal */
+body.tema-corvinal {
+    --cor-primaria: #0e1a40;
+    --cor-escura: #070e24;
+    --cor-rodape: #040814;
+    --cor-destaque: #946b2d;
+    --cor-titulo: #c89b54;
+    --cor-fundo: #f2f4f8;
+    --cor-texto-botao: #ffffff;
+    --cor-texto-header: #ffffff;
+}
+
+/* Tema Lufa-Lufa */
+body.tema-lufalufa {
+    --cor-primaria: #ecb939;
+    --cor-escura: #372e29;
+    --cor-rodape: #1f1a17;
+    --cor-destaque: #372e29;
+    --cor-titulo: #1f1a17;
+    --cor-fundo: #fdfaf0;
+    --cor-texto-botao: #1f1a17;
+    --cor-texto-header: #1f1a17;
+}
+
+.main-header {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-header);
+    padding: 15px 0;
+    margin-bottom: 20px;
+    border-bottom: 4px solid var(--cor-destaque);
+}
+
+.main-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-header h2 {
+    margin: 0;
+    color: var(--cor-titulo);
+}
+
+.main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.main-header nav a {
+    color: var(--cor-texto-header);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.main-header nav a:hover {
+    text-decoration: underline;
+}
+
+.banner-hogwarts {
+    background-color: var(--cor-primaria);
+    border: 2px solid var(--cor-destaque);
+    color: var(--cor-texto-header);
+}
+
+.banner-hogwarts h2 {
+    color: var(--cor-titulo);
+}
+
+.card-header-hogwarts {
+    background-color: var(--cor-escura);
+    color: #ffffff;
+}
+
+.btn-hogwarts {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-botao);
+    border: 1px solid var(--cor-destaque);
+}
+
+.btn-hogwarts:hover {
+    background-color: var(--cor-escura);
+    color: #ffffff;
+}
+
+.page-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.content-panel {
+    flex: 1;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dcd6c8;
+}
+
+.header-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main-footer {
+    background-color: var(--cor-rodape);
+    color: #dcd6c8;
+    padding: 25px 0 15px 0;
+    margin-top: 30px;
+    text-align: center;
+    border-top: 3px solid var(--cor-destaque);
+}
+
+.sidebar {
+    width: 220px;
+    background-color: var(--cor-escura);
+    color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.sidebar-header {
+    padding: 16px 20px;
+    background-color: var(--cor-primaria);
+    border-bottom: 1px solid var(--cor-destaque);
+}
+
+.sidebar-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--cor-titulo);
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar-nav li + li {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-nav a {
+    display: block;
+    padding: 14px 20px;
+    color: #f4f1ea;
+    text-decoration: none;
+}
+
+.sidebar-nav a:hover {
+    background-color: var(--cor-primaria);
+}
+
+/* Cores exclusivas de cada Casa nos Cards */
+.card-grifinoria {
+    background-color: #740001;
+    color: #ffffff;
+    border: 3px solid #d3a625;
+}
+
+.card-sonserina {
+    background-color: #1a472a;
+    color: #ffffff;
+    border: 3px solid #aaaaaa;
+}
+
+.card-corvinal {
+    background-color: #0e1a40;
+    color: #ffffff;
+    border: 3px solid #946b2d;
+}
+
+.card-lufalufa {
+    background-color: #ecb939;
+    color: #2c241e;
+    border: 3px solid #372e29;
+}
